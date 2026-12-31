@@ -1,0 +1,23 @@
+schema_version = "1.0.0"
+
+id = "hdri_split"
+version = "0.1.0"
+name = "HDRI Split"
+tagline = "Split HDRIs into a low-res EXR and full-res sRGB JPEG with HDR highlight recovery"
+type = "add-on"
+
+maintainer = "Mr No Hands"
+tags = ["Render", "World", "Lighting", "Node"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+copyright = [
+  "2026 Mr No Hands",
+]
+
+[permissions]
+files = "Read and write HDRI, EXR, and JPEG files in your asset library"
